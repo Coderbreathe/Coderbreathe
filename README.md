@@ -8,6 +8,6 @@
 - **[Enterprise Agentic & Cloud Systems](https://github.com/Coderbreathe)** — Production SQL/data-cleansing workflows on Amazon EKS, RDS, and S3 with blue-green zero-downtime deployments *(work portfolio — architecture notes available on request)*.
 
 #### Connect
-- **LinkedIn:** [linkedin.com/in/your-handle](https://linkedin.com)
-- **Email:** your.email@example.com
+- **LinkedIn:** [linkedin.com/in/sanskar-s/](https://linkedin.com)
+- **Email:** sanskar.25603@gmail.com
 - **Location:** Bengaluru, India
