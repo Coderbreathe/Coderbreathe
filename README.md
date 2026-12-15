@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Sanskar 👋
 
-<!--
-**Coderbreathe/Coderbreathe** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software & AI Engineer** building distributed backends, multi-agent LLM pipelines, and cloud infrastructure (`Python` · `FastAPI` · `TypeScript` · `Next.js` · `PostgreSQL` · `AWS` · `Kubernetes`).
 
-Here are some ideas to get you started:
+#### Featured Engineering Work
+- **[SizeFlow](https://github.com/Coderbreathe)** — Full-stack media compression SaaS built with Next.js, Cloudinary, Prisma, and PostgreSQL with async processing pipelines.
+- **[Deep Research & RAG Engine](https://github.com/Coderbreathe)** — Multi-hop retrieval and synthesis pipeline using FastAPI, pgvector/Pinecone, and structured LLM evaluation gates.
+- **[Enterprise Agentic & Cloud Systems](https://github.com/Coderbreathe)** — Production SQL/data-cleansing workflows on Amazon EKS, RDS, and S3 with blue-green zero-downtime deployments *(work portfolio — architecture notes available on request)*.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Connect
+- **LinkedIn:** [linkedin.com/in/your-handle](https://linkedin.com)
+- **Email:** your.email@example.com
+- **Location:** Bengaluru, India
