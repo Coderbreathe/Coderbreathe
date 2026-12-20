@@ -45,5 +45,5 @@ I build distributed backends, multi-agent LLM workflows, and production cloud in
 ---
 
 <p align="center">
-  📍 Bengaluru, India &nbsp;·&nbsp; <a href="https://linkedin.com/in/sanskar-s">Connect on LinkedIn</a>
+  📍 Bengaluru, India &nbsp;·&nbsp; <a href="mailto:sanskar.25603@gmail.com">sanskar.25603@gmail.com</a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/sanskar-s">Connect on LinkedIn</a>
 </p>
