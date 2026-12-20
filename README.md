@@ -5,7 +5,7 @@
 **Software & AI Engineer** · Backend Systems, Agentic LLM Pipelines & Cloud Infrastructure
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-in%2Fsanskar--s-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/sanskar-s)
-[![GitHub](https://img.shields.io/badge/GitHub-Coderbreathe-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Coderbreathe)
+[![GitHub](https://img.shields.io/badge/GitHub-Coderbreathe-10B981?style=flat-square&logo=github&logoColor=white)](https://github.com/Coderbreathe)
 [![AWS Certified](https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=flat-square&logo=amazonaws&logoColor=white)](https://github.com/Coderbreathe)
 
 </div>
